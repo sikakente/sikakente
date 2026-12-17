@@ -15,6 +15,8 @@ Senior engineer with close to a decade in regulated financial services (Rothesay
 Python · Java · TypeScript · React · NestJS · SQLAlchemy · PostgreSQL · Airflow · Kubernetes · GKE · GCP · AWS (Certified Developer) · Terraform · Argo CD · Flux · Grafana
 
 ### Featured
+- [**vllm-on-k8s**](https://github.com/sikakente/vllm-on-k8s): self-hosted LLM inference on Kubernetes (vLLM, Helm, KEDA queue-depth autoscaling, Prometheus/Grafana, Terraform on GKE) with a benchmark harness for throughput, latency, cold start and cost per million tokens
+- [**rag-patterns**](https://github.com/sikakente/rag-patterns): simple RAG vs GraphRAG vs agentic RAG with LangChain and LangGraph on AWS (Bedrock, Lambda, API Gateway, S3, Terraform), scored by one eval harness for accuracy, recall, cost and latency
 - [**sikasem**](https://github.com/sikakente/sikasem): full-stack platform for a UK to Ghana export business (NestJS, Prisma, PostgreSQL, Expo React Native, RBAC, CI)
 
 [LinkedIn](https://www.linkedin.com/in/kennethmmensah)
